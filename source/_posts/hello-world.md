@@ -1,38 +1,17 @@
 ---
-title: Hello World
+title: 你好，新博客
+date: 2026-04-02
+categories:
+  - 随笔
+tags:
+  - hexo
+  - flexblock
 ---
-Welcome to [Hexo](https://hexo.io/)! This is your very first post. Check [documentation](https://hexo.io/docs/) for more info. If you get any problems when using Hexo, you can find the answer in [troubleshooting](https://hexo.io/docs/troubleshooting.html) or you can ask me on [GitHub](https://github.com/hexojs/hexo/issues).
 
-## Quick Start
+博客已迁移到 hexo-theme-flexblock 主题，开启新的写作旅程。
 
-### Create a new post
+<!-- more -->
 
-``` bash
-$ hexo new "My New Post"
-```
+使用 Hexo 8 + flexblock 主题重建，通过 GitHub Actions 自动部署。
 
-More info: [Writing](https://hexo.io/docs/writing.html)
-
-### Run server
-
-``` bash
-$ hexo server
-```
-
-More info: [Server](https://hexo.io/docs/server.html)
-
-### Generate static files
-
-``` bash
-$ hexo generate
-```
-
-More info: [Generating](https://hexo.io/docs/generating.html)
-
-### Deploy to remote sites
-
-``` bash
-$ hexo deploy
-```
-
-More info: [Deployment](https://hexo.io/docs/one-command-deployment.html)
+以后写新文章只需在 `source/_posts/` 下新建 Markdown 文件，push 到 GitHub 即可自动发布。
