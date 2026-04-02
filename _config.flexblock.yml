@@ -1,0 +1,69 @@
+# Header 导航菜单
+menu:
+  首页: /
+  归档: /archives
+  关于: /about
+
+# 主页 banner 图
+banner: https://picsum.photos/1920/400?random=1
+
+# 站点通知（留空不显示）
+notice:
+
+# 作者信息
+author:
+  name: darryrzhong
+  avatar: /images/avatar.jpg
+  description: 人必有痴，而后有成
+
+# TOC 目录
+toc:
+  max_depth: 3
+  min_depth: 2
+
+# 评论（关闭）
+comments:
+  enable: false
+  use: valine
+
+# 视频播放器
+dplayer:
+  enable: true
+  theme: "#b7daff"
+  autoplay: false
+  loop: false
+  mutex: true
+
+# 音频播放器
+aplayer:
+  enable: true
+  theme: "#b7daff"
+  autoplay: false
+  loop: false
+  mutex: true
+  lrcType: 3
+
+# MathJax
+mathjax:
+  enable: false
+
+# polyfill
+polyfill:
+  enable: false
+
+# 备案信息（留空）
+beian:
+
+# 统计（留空）
+google_analytics:
+baidu_analytics:
+
+# favicon
+favicon: /images/favicon.ico
+
+# 社交图标
+social_icon:
+  enable: true
+  icons:
+    weibo: http://weibo.com/darryrzhong
+    github: https://github.com/darryrzhong
